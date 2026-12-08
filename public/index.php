@@ -84,8 +84,7 @@ churches' websites via our <a href="/members.php">Members and projects</a> page.
 <div>
 <p>
 We will meet together for worship in the <b>Week of Prayer for Christian Unity</b>,
-at the United Reformed Church, Osborn Road South, on Sunday 24th January. 
-Time to be confirmed, but likely to be either 3pm or 4pm.
+at the United Reformed Church, Osborn Road South, on Sunday 24th January at 4pm.
 </div>
 <?php endif; ?>
 <?php if (today_in_range(end: '2027-02-04')): ?>
